@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOID HARVEST — Neon Salvage Arcade</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; background: #05030f;
+    overflow: hidden; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  #stage { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  #fallback {
+    position: fixed; inset: 0; display: none; place-items: center;
+    color: #9ff3ff; background: #05030f; text-align: center; font-size: 18px;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="800"></canvas>
+<div id="fallback"><p>VOID HARVEST needs JavaScript and canvas.<br>Open this page in a desktop browser.</p></div>
+<script type="module" src="./src/main.js"></script>
+<script>
+  if (!window.HTMLCanvasElement) document.getElementById('fallback').style.display = 'grid';
+</script>
+</body>
+</html>
